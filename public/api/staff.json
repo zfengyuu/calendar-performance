@@ -1,0 +1,44 @@
+[
+  {
+    "id": "staff-anna",
+    "name": "Anna Lee",
+    "email": "anna@example.com",
+    "imageKey": null,
+    "serviceStaffs": [
+      { "serviceId": "svc-haircut" },
+      { "serviceId": "svc-color" }
+    ],
+    "shifts": [{ "start": 540, "end": 1080 }]
+  },
+  {
+    "id": "staff-minh",
+    "name": "Minh Tran",
+    "email": "minh@example.com",
+    "imageKey": null,
+    "serviceStaffs": [
+      { "serviceId": "svc-manicure" },
+      { "serviceId": "svc-facial" }
+    ],
+    "shifts": [{ "start": 600, "end": 1110 }]
+  },
+  {
+    "id": "staff-sophia",
+    "name": "Sophia Nguyen",
+    "email": "sophia@example.com",
+    "imageKey": null,
+    "serviceStaffs": [
+      { "serviceId": "svc-haircut" },
+      { "serviceId": "svc-manicure" },
+      { "serviceId": "svc-facial" }
+    ],
+    "shifts": [{ "start": 480, "end": 1020 }]
+  },
+  {
+    "id": "staff-noah",
+    "name": "Noah Pham",
+    "email": "noah@example.com",
+    "imageKey": null,
+    "serviceStaffs": [{ "serviceId": "svc-color" }],
+    "shifts": []
+  }
+]

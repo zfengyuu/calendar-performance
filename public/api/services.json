@@ -1,0 +1,42 @@
+[
+  {
+    "id": "svc-haircut",
+    "name": "Signature Haircut",
+    "duration": 45,
+    "price": 45,
+    "color": "#7dd3fc",
+    "categoryId": "cat-hair",
+    "categoryName": "Hair",
+    "state": "active"
+  },
+  {
+    "id": "svc-color",
+    "name": "Color Refresh",
+    "duration": 90,
+    "price": 120,
+    "color": "#f0abfc",
+    "categoryId": "cat-hair",
+    "categoryName": "Hair",
+    "state": "active"
+  },
+  {
+    "id": "svc-manicure",
+    "name": "Gel Manicure",
+    "duration": 60,
+    "price": 55,
+    "color": "#fde68a",
+    "categoryId": "cat-nails",
+    "categoryName": "Nails",
+    "state": "active"
+  },
+  {
+    "id": "svc-facial",
+    "name": "Hydrating Facial",
+    "duration": 75,
+    "price": 95,
+    "color": "#86efac",
+    "categoryId": "cat-skin",
+    "categoryName": "Skin",
+    "state": "active"
+  }
+]

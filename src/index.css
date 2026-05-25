@@ -39,6 +39,10 @@
     --sidebar-accent-foreground: oklch(0.216 0.006 56.043);
     --sidebar-border: oklch(0.923 0.003 48.717);
     --sidebar-ring: oklch(0.709 0.01 56.259);
+    --calendar-cell-bg: #ffffff;
+    --calendar-cell-muted-bg: #f8fafc;
+    --calendar-cell-stripe: #e2e8f0;
+    --calendar-grid-border: #d6dee8;
 }
 
 .dark {
@@ -73,6 +77,10 @@
     --sidebar-accent-foreground: oklch(0.985 0.001 106.423);
     --sidebar-border: oklch(1 0 0 / 10%);
     --sidebar-ring: oklch(0.553 0.013 58.071);
+    --calendar-cell-bg: #171717;
+    --calendar-cell-muted-bg: #171717;
+    --calendar-cell-stripe: #2f2f2f;
+    --calendar-grid-border: #353535;
 }
 
 @theme inline {

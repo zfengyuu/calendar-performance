@@ -1,0 +1,72 @@
+[
+  {
+    "id": "bksv-1001-a",
+    "bookingId": "booking-1001",
+    "serviceId": "svc-haircut",
+    "staffId": "staff-anna",
+    "beginAt": 570,
+    "duration": 45,
+    "price": 45,
+    "state": "confirmed"
+  },
+  {
+    "id": "bksv-1002-a",
+    "bookingId": "booking-1002",
+    "serviceId": "svc-color",
+    "staffId": "staff-anna",
+    "beginAt": 600,
+    "duration": 90,
+    "price": 120,
+    "state": "waiting"
+  },
+  {
+    "id": "bksv-1003-a",
+    "bookingId": "booking-1003",
+    "serviceId": "svc-manicure",
+    "staffId": "staff-minh",
+    "beginAt": 720,
+    "duration": 60,
+    "price": 55,
+    "state": "serving"
+  },
+  {
+    "id": "bksv-1003-b",
+    "bookingId": "booking-1003",
+    "serviceId": "svc-facial",
+    "staffId": "staff-sophia",
+    "beginAt": 795,
+    "duration": 75,
+    "price": 95,
+    "state": "serving"
+  },
+  {
+    "id": "bksv-1004-a",
+    "bookingId": "booking-1004",
+    "serviceId": "svc-facial",
+    "staffId": "staff-minh",
+    "beginAt": 840,
+    "duration": 75,
+    "price": 95,
+    "state": "done"
+  },
+  {
+    "id": "bksv-1005-a",
+    "bookingId": "booking-1005",
+    "serviceId": "svc-color",
+    "staffId": "staff-sophia",
+    "beginAt": 930,
+    "duration": 120,
+    "price": 0,
+    "state": "confirmed"
+  },
+  {
+    "id": "bksv-1006-a",
+    "bookingId": "booking-1006",
+    "serviceId": "svc-haircut",
+    "staffId": "staff-sophia",
+    "beginAt": 660,
+    "duration": 45,
+    "price": 45,
+    "state": "confirmed"
+  }
+]

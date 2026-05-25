@@ -1,0 +1,68 @@
+[
+  {
+    "id": "booking-1001",
+    "name": "Mia Johnson",
+    "date": "2026-05-24",
+    "beginAt": 570,
+    "state": "confirmed",
+    "type": "offline",
+    "clientId": "client-mia",
+    "products": [],
+    "sales": []
+  },
+  {
+    "id": "booking-1002",
+    "name": "David Kim",
+    "date": "2026-05-24",
+    "beginAt": 600,
+    "state": "waiting",
+    "type": "online",
+    "clientId": "client-david",
+    "products": [],
+    "sales": []
+  },
+  {
+    "id": "booking-1003",
+    "name": "Linh Vo",
+    "date": "2026-05-24",
+    "beginAt": 720,
+    "state": "serving",
+    "type": "offline",
+    "clientId": "client-linh",
+    "products": [],
+    "sales": []
+  },
+  {
+    "id": "booking-1004",
+    "name": "Ethan Brown",
+    "date": "2026-05-24",
+    "beginAt": 840,
+    "state": "done",
+    "type": "offline",
+    "clientId": "client-ethan",
+    "products": [],
+    "sales": [{ "id": "sale-1004" }]
+  },
+  {
+    "id": "booking-1005",
+    "name": "Blocked Time",
+    "date": "2026-05-24",
+    "beginAt": 930,
+    "state": "confirmed",
+    "type": "block",
+    "clientId": null,
+    "products": [],
+    "sales": []
+  },
+  {
+    "id": "booking-1006",
+    "name": "Olivia Smith",
+    "date": "2026-05-25",
+    "beginAt": 660,
+    "state": "confirmed",
+    "type": "online",
+    "clientId": "client-olivia",
+    "products": [],
+    "sales": []
+  }
+]
